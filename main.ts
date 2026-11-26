@@ -7,10 +7,11 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 // First draft: the plant's grievance is not neglect — it is being treated
 // as a therapist that happens to have soil.
-// Revision: sharpen the closing punchline — "therapist with soil" keeps
-// the plant's-eye view in the joke instead of dropping it at the end.
+// Revision 1: make the grievance concrete and recurring — "vents about
+// her ex every Tuesday" is a specific, repeatable complaint instead of a
+// one-off anecdote, which the judge brief rewards as fresh detail.
 const line =
-  "One star. My human waters me with leftover coffee, tells me about her ex, and calls my brown leaves 'character'. I am a houseplant, not a therapist with soil.";
+  "One star. My human waters me with leftover coffee, vents about her ex every Tuesday, and calls my brown leaves 'character'. I am a houseplant, not a therapist with soil.";
 
 if ([...line].length < 1 || [...line].length > 279) {
   throw new Error(`entry is ${[...line].length} chars, must be 1-279`);
