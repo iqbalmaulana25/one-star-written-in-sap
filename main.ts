@@ -11,8 +11,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 // The plant's grievance is not neglect — it is being treated as a therapist
-// that happens to have soil. The closing punchline keeps the plant's-eye
-// view in the joke instead of dropping it at the end.
+// that happens to have soil, and served yesterday's coffee for it. The
+// closing punchline keeps the plant's-eye view in the joke instead of
+// dropping it at the end.
 const line =
   "One star. My human waters me with yesterday's cold coffee, vents about her ex every Tuesday, and calls my brown leaves 'character'. I am a houseplant, not a therapist with soil.";
 
