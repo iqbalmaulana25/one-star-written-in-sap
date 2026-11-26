@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> One star. My human waters me with leftover coffee, tells me about her ex, and calls my brown leaves 'character'. I am a houseplant, not a therapist with soil.
+> One star. My human waters me with yesterday's cold coffee, vents about her ex every Tuesday, and calls my brown leaves 'character'. I am a houseplant, not a therapist with soil.
